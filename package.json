@@ -1,0 +1,21 @@
+{
+  "name": "linkmod964",
+  "version": "0.0.0",
+  "description": "Detects coordinated link seeding across distinct accounts in a rolling window",
+  "main": "index.js",
+  "scripts": {
+    "build": "devvit build",
+    "upload": "devvit upload",
+    "playtest": "devvit playtest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@devvit/public-api": "0.12.24"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "type": "module",
+  "private": true,
+  "license": "BSD-3-Clause"
+}
